@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+env/
+
+# Environment variables
+.env
+
+# Model & ML artifacts
+backend/model/*.h5
+backend/model/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db

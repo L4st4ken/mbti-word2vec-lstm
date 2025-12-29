@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+tensorflow
+numpy
+pickle-mixin
+scikit-learn
+pydantic
